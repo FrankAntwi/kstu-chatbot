@@ -1,0 +1,123 @@
+.App {
+  text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.App-header {
+  padding: 40px 20px;
+  color: #333;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.App-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #667eea;
+  font-weight: 700;
+}
+
+.App-header p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 40px;
+  color: #555;
+}
+
+.demo-content {
+  text-align: left;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}
+
+.demo-content h2 {
+  color: #667eea;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  margin-top: 30px;
+}
+
+.demo-content h2:first-child {
+  margin-top: 0;
+}
+
+.demo-content p {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.demo-content ul {
+  color: #666;
+  line-height: 1.8;
+  padding-left: 20px;
+}
+
+.demo-content li {
+  margin-bottom: 8px;
+}
+
+.sample-questions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.sample-questions button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 10px rgba(102, 126, 234, 0.3);
+}
+
+.sample-questions button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.sample-questions button:active {
+  transform: translateY(0);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .App-header {
+    padding: 20px 15px;
+  }
+
+  .App-header h1 {
+    font-size: 2rem;
+  }
+
+  .demo-content {
+    padding: 20px;
+    margin: 10px;
+  }
+
+  .sample-questions {
+    flex-direction: column;
+  }
+
+  .sample-questions button {
+    width: 100%;
+    text-align: left;
+  }
+}
+
+/* Ensure chat widget doesn't interfere with content */
+@media (max-width: 480px) {
+  .App {
+    padding-bottom: 80px; /* Space for minimized chat widget */
+  }
+}
